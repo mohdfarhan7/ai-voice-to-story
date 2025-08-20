@@ -1,0 +1,393 @@
+# =====================================================
+# MICHELANGLO COMPLETE REQUIREMENTS.TXT
+# All dependencies needed for the Michelanglo application
+# =====================================================
+
+# Core FastAPI Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# Database and ORM
+sqlalchemy==2.0.27
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Authentication and Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+
+# Data Validation and Serialization
+pydantic==2.6.1
+pydantic[email]==2.6.1
+email-validator==2.1.0.post1
+
+# Environment and Configuration
+python-dotenv==1.0.1
+
+# AI and Machine Learning
+openai==1.12.0
+
+# Payment Processing
+stripe==8.9.0
+
+# PDF Generation and Document Processing
+reportlab==4.0.4
+Pillow==10.2.0
+
+# HTML and XML Processing
+html5lib==1.1
+lxml==5.1.0
+
+# Firebase Integration
+firebase-admin==6.4.0
+
+# File Processing and Audio
+python-magic==0.4.27
+aiofiles==23.2.1
+
+# HTTP and Network
+httpx==0.27.0
+requests==2.31.0
+
+# Async Support
+asyncio-mqtt==0.16.1
+
+# Logging and Monitoring
+structlog==24.1.0
+
+# Development and Testing
+pytest==8.0.0
+pytest-asyncio==0.23.5
+black==24.1.1
+flake8==7.0.0
+mypy==1.8.0
+
+# Production and Deployment
+gunicorn==21.2.0
+supervisor==4.2.5
+
+# Additional Utilities
+python-dateutil==2.8.2
+pytz==2024.1
+uuid==1.30
+
+# CORS and Middleware
+starlette==0.36.3
+
+# File Upload and Processing
+python-multipart==0.0.9
+
+# JSON and Data Processing
+orjson==3.9.15
+
+# Time and Date Handling
+arrow==1.3.0
+
+# URL and Path Processing
+pathlib2==2.3.7
+
+# System and OS Utilities
+psutil==5.9.8
+
+# Memory and Performance
+memory-profiler==0.61.0
+
+# Database Connection Pooling
+psycopg2-pool==1.1
+
+# Email and SMTP
+aiosmtplib==3.0.1
+
+# Async Database
+asyncpg==0.29.0
+
+# Caching (Optional)
+redis==5.0.1
+aioredis==2.0.1
+
+# Monitoring and Health Checks
+healthcheck==1.3.4
+
+# Rate Limiting
+slowapi==0.1.9
+
+# API Documentation
+fastapi-openapi==0.0.1
+
+# Background Tasks
+celery==5.3.4
+redis==5.0.1
+
+# File System Operations
+pathlib==1.0.1
+
+# Image Processing (if needed)
+Pillow==10.2.0
+
+# Audio Processing (if needed)
+pydub==0.25.1
+librosa==0.10.1
+
+# Machine Learning (if needed)
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+
+# Web Scraping (if needed)
+beautifulsoup4==4.12.2
+lxml==5.1.0
+
+# Data Visualization (if needed)
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Configuration Management
+dynaconf==3.2.4
+
+# Security Headers
+secure==0.3.2
+
+# API Rate Limiting
+fastapi-limiter==0.1.5
+
+# Database Migrations
+alembic==1.13.1
+
+# Testing Framework
+pytest==8.0.0
+pytest-asyncio==0.23.5
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Code Quality
+black==24.1.1
+isort==5.13.2
+flake8==7.0.0
+mypy==1.8.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.3
+
+# Development Tools
+ipython==8.20.0
+jupyter==1.0.0
+
+# Production Monitoring
+sentry-sdk[fastapi]==1.40.0
+
+# Health Checks
+healthcheck==1.3.4
+
+# API Versioning
+fastapi-versioning==0.10.0
+
+# Database Connection Pooling
+sqlalchemy-pool==0.1.0
+
+# Async Support
+asyncio==3.4.3
+
+# File Upload Optimization
+aiofiles==23.2.1
+
+# Memory Optimization
+psutil==5.9.8
+
+# Performance Monitoring
+py-spy==0.3.14
+
+# Security Scanning
+bandit==1.7.5
+
+# Dependency Management
+pip-tools==7.3.0
+
+# Environment Management
+virtualenv==20.25.0
+
+# Container Support
+docker==6.1.3
+
+# Cloud Deployment
+boto3==1.34.0
+google-cloud-storage==2.10.0
+
+# WebSocket Support (if needed)
+websockets==12.0
+
+# GraphQL Support (if needed)
+strawberry-graphql==0.217.0
+
+# REST API Testing
+pytest-httpx==0.27.0
+
+# Database Testing
+pytest-postgresql==7.0.0
+
+# Mock Testing
+responses==0.24.1
+
+# Performance Testing
+locust==2.17.0
+
+# API Documentation
+fastapi-swagger-ui==5.9.1
+
+# CORS Support
+fastapi-cors==0.0.6
+
+# Authentication Middleware
+fastapi-auth==0.1.0
+
+# File Upload Middleware
+python-multipart==0.0.9
+
+# Background Job Processing
+rq==1.15.1
+
+# Task Queue
+celery==5.3.4
+
+# Message Queue
+pika==1.3.2
+
+# Cache Management
+cachetools==5.3.2
+
+# Configuration Management
+python-decouple==3.8
+
+# Logging Enhancement
+loguru==0.7.2
+
+# Error Handling
+fastapi-exception-handler==0.1.0
+
+# API Response Formatting
+fastapi-responses==0.0.1
+
+# Database Query Optimization
+sqlalchemy-utils==0.41.1
+
+# Data Validation
+marshmallow==3.20.1
+
+# Serialization
+marshmallow-sqlalchemy==0.29.0
+
+# API Schema Generation
+apispec==6.3.0
+
+# OpenAPI Support
+apispec-webframeworks==0.5.2
+
+# API Documentation
+fastapi-openapi==0.0.1
+
+# Health Check Endpoints
+fastapi-health==0.1.0
+
+# Rate Limiting
+slowapi==0.1.9
+
+# Security Headers
+secure==0.3.2
+
+# CORS Management
+fastapi-cors==0.0.6
+
+# Authentication
+fastapi-auth==0.1.0
+
+# File Upload
+python-multipart==0.0.9
+
+# Background Tasks
+celery==5.3.4
+
+# Task Queue
+rq==1.15.1
+
+# Message Queue
+pika==1.3.2
+
+# Cache
+redis==5.0.1
+aioredis==2.0.1
+
+# Configuration
+dynaconf==3.2.4
+python-decouple==3.8
+
+# Logging
+loguru==0.7.2
+structlog==24.1.0
+
+# Monitoring
+sentry-sdk[fastapi]==1.40.0
+healthcheck==1.3.4
+
+# Performance
+py-spy==0.3.14
+psutil==5.9.8
+
+# Security
+bandit==1.7.5
+secure==0.3.2
+
+# Development
+ipython==8.20.0
+jupyter==1.0.0
+black==24.1.1
+isort==5.13.2
+flake8==7.0.0
+mypy==1.8.0
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.5
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-httpx==0.27.0
+pytest-postgresql==7.0.0
+responses==0.24.1
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.3
+
+# Deployment
+gunicorn==21.2.0
+supervisor==4.2.5
+docker==6.1.3
+
+# Cloud Services
+boto3==1.34.0
+google-cloud-storage==2.10.0
+
+# Additional Utilities
+python-dateutil==2.8.2
+pytz==2024.1
+uuid==1.30
+arrow==1.3.0
+pathlib2==2.3.7
+orjson==3.9.15
+starlette==0.36.3
+
+# =====================================================
+# END OF REQUIREMENTS.TXT
+# =====================================================
+
+# Installation Instructions:
+# 1. Create virtual environment: python -m venv venv
+# 2. Activate virtual environment: 
+#    - Windows: venv\Scripts\activate
+#    - Linux/Mac: source venv/bin/activate
+# 3. Install dependencies: pip install -r requirements.txt
+# 4. For production, use: pip install -r requirements.txt --no-dev
+
+# Optional: Install only production dependencies
+# pip install fastapi uvicorn sqlalchemy psycopg2-binary python-jose[cryptography] passlib[bcrypt] python-multipart python-dotenv pydantic openai stripe reportlab Pillow firebase-admin 

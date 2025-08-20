@@ -1,0 +1,19 @@
+[Unit]
+Description=Michelanglo FastAPI Application
+After=network.target postgresql.service
+
+[Service]
+User=aitechnotech
+Group=aitechnotech
+WorkingDirectory=/home/aitechnotech/michelanglo
+Environment="PATH=/home/aitechnotech/michelanglo/venv/bin"
+Environment="DATABASE_URL=postgresql://aitechnotech:TECH@#aitechnotech2020@localhost:5432/michelanglodatabase"
+Environment="PYTHONPATH=/home/aitechnotech/michelanglo"
+ExecStart=/home/aitechnotech/michelanglo/venv/bin/uvicorn app:app --host 0.0.0.0 --port 8002 --root-path /michelanglo
+Restart=always
+RestartSec=10
+StandardOutput=append:/var/log/michelanglo/access.log
+StandardError=append:/var/log/michelanglo/error.log
+
+[Install]
+WantedBy=multi-user.target 
